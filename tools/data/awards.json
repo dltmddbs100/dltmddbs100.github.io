@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Best Paper Award",
+    "venue": "Annual Conference on Human and Cognitive Language Technology (HCLT 2025)",
+    "detail": "KULLM-RAG: A RAG-Specialized Large Language Model with Intelligent Self-Verification",
+    "detail_url": "https://koreascience.kr/article/CFKO202533050427020.pub?&lang=en",
+    "date": "Oct 2025"
+  },
+  {
+    "name": "Best Paper Award",
+    "venue": "Annual Conference on Human and Cognitive Language Technology (HCLT 2023)",
+    "detail": "KoCheckGPT: Korean LLM written document detector",
+    "detail_url": "https://koreascience.kr/article/CFKO202306643317050.pub?&lang=en",
+    "date": "Oct 2023"
+  },
+  {
+    "name": "Best Paper Award",
+    "venue": "Annual Conference on Human and Cognitive Language Technology (HCLT 2023)",
+    "detail": "Analysis of Toxicity and Bias of ChatGPT within Korean Social Context",
+    "detail_url": "https://koreascience.kr/article/CFKO202306643317435.page?&lang=en",
+    "date": "Oct 2023"
+  },
+  {
+    "name": "Ministry of Science and ICT Award",
+    "venue": "ICT Challenge",
+    "detail": "2nd place",
+    "detail_url": "https://hiai.korea.ac.kr/award/?mod=document&uid=160",
+    "date": "2022"
+  },
+  {
+    "name": "Statistics Korea Award",
+    "venue": "Artificial Intelligence Competition",
+    "detail": "1st place &mdash; HiBERT, an architecture capturing hierarchical information of the Korea Standard Industry Code",
+    "detail_url": "https://github.com/dltmddbs100/KSIC_Automation",
+    "date": "2022"
+  }
+]

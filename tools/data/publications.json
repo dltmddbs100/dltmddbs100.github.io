@@ -1,0 +1,245 @@
+[
+  {
+    "key": "language-chain",
+    "title": "Language Chain in Alignment: Cross-Lingual Ranking Preference Optimization",
+    "authors": ["Seungyoon Lee", "Minhyuk Kim", "Jungseob Lee", "Heuiseok Lim"],
+    "marks": {"Heuiseok Lim": "†"},
+    "venue": "EMNLP 2026",
+    "group": "2026",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://arxiv.org/abs/2608.23149", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://arxiv.org/pdf/2608.23149"
+  },
+  {
+    "key": "clear",
+    "title": "CLEAR: Cross-Lingual Enhancement in Retrieval via Reverse-training",
+    "authors": ["Seungyoon Lee", "Minhyuk Kim", "Seongtae Hong", "Youngjoon Jang", "Dongsuk Oh", "Heuiseok Lim"],
+    "marks": {"Heuiseok Lim": "†"},
+    "venue": "ACL 2026",
+    "group": "2026",
+    "badges": [],
+    "links": [
+      {"label": "PDF", "url": "https://aclanthology.org/2026.acl-long.13", "icon": "fas fa-file-pdf"},
+      {"label": "Code", "url": "https://github.com/dltmddbs100/CLEAR", "icon": "fab fa-github"}
+    ],
+    "pdf_url": "https://aclanthology.org/2026.acl-long.13.pdf"
+  },
+  {
+    "key": "cultureconverse",
+    "title": "CultureConverse: A Multilingual Multi-turn Simulation Harness for Culturally Grounded Assistance in East and Southeast Asia",
+    "authors": ["Bryan Chen Zhengyu Tan", "Weihua Zheng", "Thong T. Doan", "Bich Ngoc Doan", "Jia Wang Peh", "Xiaoyuan Yi", "Jing Yao", "Xing Xie", "Nancy F. Chen", "Zhengyuan Liu", "JinYeong Bak", "Wafi Shamdi", "Soo Kai Chie", "Liew Yu Siong", "Aina Azyyati Binti Mohamad Rezal", "Lew Yan Yan Vanessa", "Huadan Wu", "Dylan Raharja", "Nadya Yuki Wangsajaya", "Akane Fukushige", "Kazushi Kato", "Koji Inoue", "Tatsuya Kawahara", "Jaehyung Seo", "Dongjun Kim", "Seungyoon Lee", "Zi Haur Pang", "Rui Yang Tan", "Charibeth Ko Cheng", "Maria Regina Justina Estuar", "Jann Railey Montalan", "Pham Minh Duc", "Roy Ka-Wei Lee"],
+    "marks": {},
+    "venue": "EMNLP 2026",
+    "group": "2026",
+    "badges": [],
+    "links": [],
+    "pdf_url": null
+  },
+  {
+    "key": "query-synergy",
+    "title": "Query-Synergy: Leveraging High-Resource Languages for Improving Retrieval Performance Across Multiple Languages",
+    "authors": ["Seongtae Hong", "Jungseob Lee", "Hyeonseok Moon", "Seungyoon Lee", "Youngjoon Jang", "Heuiseok Lim"],
+    "marks": {"Seongtae Hong": "*", "Jungseob Lee": "*", "Heuiseok Lim": "†"},
+    "venue": "ACL 2026 MeLLM Workshop",
+    "group": "2026",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://aclanthology.org/2026.mellm-1.4", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://aclanthology.org/2026.mellm-1.4.pdf"
+  },
+  {
+    "key": "ko-en-retrieval",
+    "title": "Improving Korean-English Cross-Lingual Retrieval: A Data-Centric Study of Language Composition and Model Merging",
+    "authors": ["Youngjoon Jang", "Junyoung Son", "Taemin Lee", "Seongtae Hong", "Hyeonseok Moon", "Seungyoon Lee", "Andrew Matteson", "Heuiseok Lim"],
+    "marks": {"Heuiseok Lim": "†"},
+    "venue": "ACL 2026 MeLLM Workshop",
+    "group": "2026",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://aclanthology.org/2026.mellm-1.3", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://aclanthology.org/2026.mellm-1.3.pdf"
+  },
+  {
+    "key": "salt",
+    "title": "Semantic Aware Linear Transfer by Recycling Pre-trained Language Models for Cross-lingual Transfer",
+    "authors": ["Seungyoon Lee", "Seongtae Hong", "Hyeonseok Moon", "Heuiseok Lim"],
+    "marks": {"Heuiseok Lim": "†"},
+    "venue": "ACL 2025 Findings",
+    "group": "2025",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://aclanthology.org/2025.findings-acl.832", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://aclanthology.org/2025.findings-acl.832.pdf"
+  },
+  {
+    "key": "torso",
+    "title": "TORSO: Template-Oriented Reasoning Towards General Tasks",
+    "authors": ["Minhyuk Kim", "Seungyoon Lee", "Heuiseok Lim"],
+    "marks": {"Heuiseok Lim": "†"},
+    "venue": "EMNLP 2025",
+    "group": "2025",
+    "badges": ["Oral"],
+    "links": [{"label": "PDF", "url": "https://aclanthology.org/2025.emnlp-main.851", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://aclanthology.org/2025.emnlp-main.851.pdf"
+  },
+  {
+    "key": "find-intention",
+    "title": "Find the Intention of Instruction: Comprehensive Evaluation of Instruction Understanding for Large Language Models",
+    "authors": ["Hyeonseok Moon", "Jaehyung Seo", "Seungyoon Lee", "Chanjun Park", "Heuiseok Lim"],
+    "marks": {"Chanjun Park": "†", "Heuiseok Lim": "†"},
+    "venue": "NAACL 2025 Findings",
+    "group": "2025",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://aclanthology.org/2025.findings-naacl.330", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://aclanthology.org/2025.findings-naacl.330.pdf"
+  },
+  {
+    "key": "flex",
+    "title": "FLEX: A Benchmark for Evaluating Robustness of Fairness in Large Language Models",
+    "authors": ["Dahyun Jung", "Seungyoon Lee", "Hyeonseok Moon", "Chanjun Park", "Heuiseok Lim"],
+    "marks": {"Dahyun Jung": "*", "Seungyoon Lee": "*", "Chanjun Park": "†", "Heuiseok Lim": "†"},
+    "venue": "NAACL 2025 Findings",
+    "group": "2025",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://aclanthology.org/2025.findings-naacl.199", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://aclanthology.org/2025.findings-naacl.199.pdf"
+  },
+  {
+    "key": "migrate",
+    "title": "MIGRATE: Cross-Lingual Adaptation of Domain-Specific LLMs through Code-Switching and Embedding Transfer",
+    "authors": ["Seongtae Hong", "Seungyoon Lee", "Hyeonseok Moon", "Heuiseok Lim"],
+    "marks": {"Heuiseok Lim": "†"},
+    "venue": "COLING 2025",
+    "group": "2025",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://aclanthology.org/2025.coling-main.617", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://aclanthology.org/2025.coling-main.617.pdf"
+  },
+  {
+    "key": "multifaceted-mt",
+    "title": "Translation of Multifaceted Data without Re-Training of Machine Translation Systems",
+    "authors": ["Hyeonseok Moon", "Seungyoon Lee", "Seongtae Hong", "Seungjun Lee", "Chanjun Park", "Heuiseok Lim"],
+    "marks": {"Heuiseok Lim": "†"},
+    "venue": "EMNLP 2024 Findings",
+    "group": "2024",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://aclanthology.org/2024.findings-emnlp.114", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://aclanthology.org/2024.findings-emnlp.114.pdf"
+  },
+  {
+    "key": "length-bpe",
+    "title": "Length-aware Byte Pair Encoding for Mitigating Over-segmentation in Korean Machine Translation",
+    "authors": ["Jungseob Lee", "Hyeonseok Moon", "Seungjun Lee", "Chanjun Park", "Sugyeong Eo", "Hyunwoong Ko", "Jaehyung Seo", "Seungyoon Lee", "Heuiseok Lim"],
+    "marks": {"Jungseob Lee": "*", "Hyeonseok Moon": "*", "Heuiseok Lim": "†"},
+    "venue": "ACL 2024 Findings",
+    "group": "2024",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://aclanthology.org/2024.findings-acl.135", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://aclanthology.org/2024.findings-acl.135.pdf"
+  },
+  {
+    "key": "korean-bias",
+    "title": "Exploring Inherent Biases in LLMs within Korean Social Context: A Comparative Analysis of ChatGPT and GPT-4",
+    "authors": ["Seungyoon Lee", "Dongjun Kim", "Dahyun Jung", "Chanjun Park", "Heuiseok Lim"],
+    "marks": {"Chanjun Park": "†", "Heuiseok Lim": "†"},
+    "venue": "NAACL 2024 SRW",
+    "group": "2024",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://aclanthology.org/2024.naacl-srw.11", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://aclanthology.org/2024.naacl-srw.11.pdf"
+  },
+  {
+    "key": "khscp",
+    "title": "Leveraging Pre-existing Resources for Data-Efficient Counter-Narrative Generation in Korean",
+    "authors": ["Seungyoon Lee", "Chanjun Park", "Dahyun Jung", "Hyeonseok Moon", "Jaehyung Seo", "Sugyeong Eo", "Heuiseok Lim"],
+    "marks": {"Heuiseok Lim": "†"},
+    "venue": "LREC-COLING 2024",
+    "group": "2024",
+    "badges": ["Oral"],
+    "links": [
+      {"label": "PDF", "url": "https://aclanthology.org/2024.lrec-main.907", "icon": "fas fa-file-pdf"},
+      {"label": "Code", "url": "https://github.com/dltmddbs100/KHSCP", "icon": "fab fa-github"}
+    ],
+    "pdf_url": "https://aclanthology.org/2024.lrec-main.907.pdf"
+  },
+  {
+    "key": "alternative-speech",
+    "title": "Alternative Speech: Complementary Method to Counter-Narrative for Better Discourse",
+    "authors": ["Seungyoon Lee", "Dahyun Jung", "Chanjun Park", "Seolhwa Lee", "Heuiseok Lim"],
+    "marks": {"Seungyoon Lee": "*", "Dahyun Jung": "*", "Chanjun Park": "*", "Heuiseok Lim": "†"},
+    "venue": "ICDM 2023 DCAI Workshop",
+    "group": "~2023",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://arxiv.org/abs/2401.14616", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://arxiv.org/pdf/2401.14616"
+  },
+  {
+    "key": "focus-on-focus",
+    "title": "Focus on FoCus: Is FoCus focused on Context, Knowledge and Persona?",
+    "authors": ["Seungyoon Lee", "Jungseob Lee", "Chanjun Park", "Sugyeong Eo", "Hyeonseok Moon", "Jaehyung Seo", "Jeongbae Park", "Heuiseok Lim"],
+    "marks": {"Seungyoon Lee": "*", "Jungseob Lee": "*", "Heuiseok Lim": "†"},
+    "venue": "COLING 2022 CCGPK Workshop",
+    "group": "~2023",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://aclanthology.org/2022.ccgpk-1.1", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://aclanthology.org/2022.ccgpk-1.1.pdf"
+  },
+  {
+    "key": "lamar",
+    "title": "LAMAR: An Open Language-Aware Multilingual Alignment Reranker",
+    "authors": ["Seongtae Hong", "Youngjoon Jang", "Jungseob Lee", "Seungyoon Lee", "Heuiseok Lim"],
+    "marks": {"Heuiseok Lim": "†"},
+    "venue": "arXiv 2026",
+    "group": "preprint",
+    "badges": [],
+    "links": [
+      {"label": "PDF", "url": "https://arxiv.org/abs/2607.22042", "icon": "fas fa-file-pdf"},
+      {"label": "Model", "url": "https://huggingface.co/nlpai-lab/LAMAR-600m", "icon": "fas fa-robot"}
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2607.22042"
+  },
+  {
+    "key": "answer-cot",
+    "title": "Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models",
+    "authors": ["Jungseob Lee", "Seungyoon Lee", "Suhyune Son", "Dongyub Jude Lee", "Sungbin Han", "Sugyeong Eo", "Heuiseok Lim"],
+    "marks": {"Heuiseok Lim": "†"},
+    "venue": "arXiv 2026",
+    "group": "preprint",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://arxiv.org/abs/2607.14552", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://arxiv.org/pdf/2607.14552"
+  },
+  {
+    "key": "beyond-penalizing",
+    "title": "Beyond Penalizing Mistakes: Stabilizing Efficiency Training in Large Reasoning Models via Adaptive Correct-Only Rewards",
+    "authors": ["Jungseob Lee", "Seungyoon Lee", "Seongtae Hong", "Minhyuk Kim", "Chanjun Park", "Heuiseok Lim"],
+    "marks": {"Jungseob Lee": "*", "Seungyoon Lee": "*", "Heuiseok Lim": "†"},
+    "venue": "arXiv 2026",
+    "group": "preprint",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://arxiv.org/abs/2606.22716", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://arxiv.org/pdf/2606.22716"
+  },
+  {
+    "key": "prism",
+    "title": "PRISM: Pruning via Interference-Signal Maximization for LLM Merging",
+    "authors": ["Jungseob Lee", "Seungyoon Lee", "Sugyeong Eo", "Hyeonseok Moon", "Jaehyung Seo", "Heuiseok Lim"],
+    "marks": {"Heuiseok Lim": "†"},
+    "venue": "Preprint",
+    "group": "preprint",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://openreview.net/pdf?id=ph9XwC5y0q", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://openreview.net/pdf?id=ph9XwC5y0q"
+  },
+  {
+    "key": "skin-deep",
+    "title": "Skin-Deep: A Geometric Diagnostic for Alignment Fragility in Large Language Model Representations",
+    "authors": ["Dongyub Jude Lee", "Jungseob Lee", "Seungyoon Lee", "Seongtae Hong", "Suhyune Son", "Sugyeong Eo", "Jaehyung Seo", "Heuiseok Lim"],
+    "marks": {"Heuiseok Lim": "†"},
+    "venue": "arXiv 2026",
+    "group": "preprint",
+    "badges": [],
+    "links": [
+      {"label": "PDF", "url": "https://arxiv.org/abs/2606.22676", "icon": "fas fa-file-pdf"},
+      {"label": "Code", "url": "https://github.com/js-lee-AI/skin-deep", "icon": "fab fa-github"}
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2606.22676"
+  }
+]

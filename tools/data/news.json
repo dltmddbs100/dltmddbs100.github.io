@@ -1,0 +1,58 @@
+[
+  {
+    "date": "Aug 2026",
+    "html": "Two papers, <a href=\"#language-chain\"><b>CRPO</b></a> and <a href=\"#cultureconverse\"><b>CultureConverse</b></a>, have been accepted @ <a href=\"https://2026.emnlp.org/\">EMNLP 2026</a>! 🎉 🇭🇺"
+  },
+  {
+    "date": "May 2026",
+    "html": "Our work, <a href=\"#clear\"><b>CLEAR</b></a>, has been accepted to the main conference @ <a href=\"https://2026.aclweb.org/\">ACL 2026</a>! 🎉 🇺🇸"
+  },
+  {
+    "date": "May 2026",
+    "html": "Two papers have been accepted @ <a href=\"https://www.mellm.org/\">ACL 2026 MeLLM Workshop</a>, on cross-lingual information retrieval. 🇺🇸"
+  },
+  {
+    "date": "Feb 2026",
+    "html": "<a href=\"https://huggingface.co/NC-AI-consortium-VAETKI/VAETKI\"><b>VAETKI</b></a>, Korea's sovereign AI foundation model, has been released. I served as the post-training team leader for the Korea University team. 🇰🇷"
+  },
+  {
+    "date": "Oct 2025",
+    "html": "🏆 Our work, <a href=\"https://koreascience.kr/article/CFKO202533050427020.pub?&amp;lang=en\"><b>KULLM-RAG</b></a>, received the <b>Best Paper Award</b> @ HCLT 2025. 🇰🇷"
+  },
+  {
+    "date": "Aug 2025",
+    "html": "Our work, <a href=\"#torso\"><b>TORSO</b></a>, has been accepted @ <a href=\"https://2025.emnlp.org/\">EMNLP 2025</a> as an <b>Oral</b> presentation! 🇨🇳"
+  },
+  {
+    "date": "May 2025",
+    "html": "Our work, <a href=\"#salt\"><b>SALT</b></a>, has been accepted @ <a href=\"https://2025.aclweb.org/\">ACL 2025 Findings</a>! 🇦🇹"
+  },
+  {
+    "date": "Jan 2025",
+    "html": "Two papers, <a href=\"#find-intention\"><b>FindIntInst</b></a> and <a href=\"#flex\"><b>FLEX</b></a>, have been accepted @ <a href=\"https://2025.naacl.org/\">NAACL 2025 Findings</a>! 🇺🇸"
+  },
+  {
+    "date": "Dec 2024",
+    "html": "Our work, <a href=\"#migrate\"><b>MIGRATE</b></a>, has been accepted @ <a href=\"https://coling2025.org/\">COLING 2025</a>. 🇦🇪"
+  },
+  {
+    "date": "Sep 2024",
+    "html": "Our work, <a href=\"#multifaceted-mt\"><b>Translation of Multifaceted Data</b></a>, has been accepted @ <a href=\"https://2024.emnlp.org/\">EMNLP 2024 Findings</a>. 🇺🇸"
+  },
+  {
+    "date": "May 2024",
+    "html": "Our work, <a href=\"#length-bpe\"><b>LeVoC</b></a>, has been accepted @ <a href=\"https://2024.aclweb.org/\">ACL 2024 Findings</a>. 🇹🇭"
+  },
+  {
+    "date": "Mar 2024",
+    "html": "Our work, <a href=\"#korean-bias\"><b>Exploring Inherent Biases in LLMs within Korean Social Context</b></a>, has been accepted @ <a href=\"https://naacl2024-srw.github.io/accepted\">NAACL 2024 SRW</a>. 🇲🇽"
+  },
+  {
+    "date": "Feb 2024",
+    "html": "Our work, <a href=\"#khscp\"><b>KHSCP</b></a>, has been accepted @ <a href=\"https://lrec-coling-2024.org/\">LREC-COLING 2024</a> as an <b>Oral</b> presentation. 🇮🇹"
+  },
+  {
+    "date": "Oct 2023",
+    "html": "🏆 Received two <b>Best Paper Awards</b> @ HCLT 2023, for <a href=\"https://koreascience.kr/article/CFKO202306643317050.pub?&amp;lang=en\">KoCheckGPT</a> and <a href=\"https://koreascience.kr/article/CFKO202306643317435.page?&amp;lang=en\">Analysis of Toxicity and Bias of ChatGPT</a>. 🇰🇷"
+  }
+]

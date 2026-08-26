@@ -1,0 +1,55 @@
+[
+  {
+    "key": "vaetki",
+    "name": "VAETKI",
+    "tagline": "Korean Sovereign AI Foundation Model",
+    "role": "Post-training Team Leader",
+    "org": "NC AI (NCSOFT)-led consortium",
+    "period": "Jun 2025 &ndash; Jan 2026",
+    "desc": [
+      "Led the full post-training pipeline &mdash; Supervised Fine-Tuning, Preference Optimization, and Multi-Node Distributed Training.",
+      "Biggest National sovereign AI foundation model project organized by the Ministry of Science and ICT.",
+      "VAETKI is a 100B+ parameter Mixture-of-Experts model (11B active at inference) with custom Multi-head Latent Attention."
+    ],
+    "links": [
+      {"label": "Model", "url": "https://huggingface.co/NC-AI-consortium-VAETKI/VAETKI", "icon": "fas fa-robot"},
+      {"label": "Technical Report", "url": "https://github.com/wbl-ncai/VAETKI/blob/releases/v1.0.0/VAETKI_Technical_Report.pdf", "icon": "fas fa-file-pdf"}
+    ],
+    "press": [
+      {"label": "Korea University", "url": "https://www.korea.ac.kr/bbs/ko/42/120917/artclView.do"},
+      {"label": "AI Times", "url": "https://www.aitimes.kr/news/articleView.html?idxno=37944"},
+      {"label": "Newstomato", "url": "https://www.newstomato.com/ReadNews.aspx?no=1270232"}
+    ]
+  },
+  {
+    "key": "kullm-r",
+    "name": "KULLM-R",
+    "tagline": "Efficient Korean Reasoning Model",
+    "role": "Project Manager",
+    "org": "NLP &amp; AI Lab, Korea University",
+    "period": "Feb &ndash; Oct 2025",
+    "desc": [
+      "Build an efficient Korean reasoning model based on Qwen3 via reinforcement learning.",
+      "Superior reasoning efficiency and mitigation of the language confusion phenomenon in Korean."
+    ],
+    "links": [
+      {"label": "Model", "url": "https://huggingface.co/nobrand/KULLM-R", "icon": "fas fa-robot"}
+    ]
+  },
+  {
+    "key": "kullm3",
+    "name": "KULLM3",
+    "tagline": "Language Transfer in Large Language Model",
+    "role": "Lead Researcher",
+    "org": "NLP &amp; AI Lab, Korea University",
+    "period": "Jan &ndash; Jul 2024",
+    "desc": [
+      "Developed a new embedding transfer method for smooth language adaptation.",
+      "An advanced instruction-following and fluent chat model specialized in Korean, closely following gpt-3.5-turbo."
+    ],
+    "links": [
+      {"label": "Model", "url": "https://huggingface.co/nlpai-lab/KULLM3", "icon": "fas fa-robot"},
+      {"label": "Github", "url": "https://github.com/nlpai-lab/KULLM", "icon": "fab fa-github"}
+    ]
+  }
+]

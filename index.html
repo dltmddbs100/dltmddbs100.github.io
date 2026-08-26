@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <title>Seungyoon Lee</title>
+  <meta name="description" content="Seungyoon Lee — integrated M.S./Ph.D. researcher at the NLP &amp; AI Lab, Korea University. Research on large language models, cross-lingual transfer, and retrieval.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Seungyoon Lee">
+  <meta property="og:description" content="Integrated M.S./Ph.D. researcher at the NLP &amp; AI Lab, Korea University. Large language models, cross-lingual transfer, retrieval.">
+  <meta property="og:url" content="https://dltmddbs100.github.io/">
+  <meta property="og:image" content="https://dltmddbs100.github.io/images/profile.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Seungyoon Lee">
+  <meta name="twitter:description" content="Integrated M.S./Ph.D. researcher at the NLP &amp; AI Lab, Korea University.">
+  <meta name="twitter:image" content="https://dltmddbs100.github.io/images/profile.jpg">
+
+  <!-- ?v= busts the browser's favicon cache, which ignores a plain reload. Bump
+       it whenever tools/make_favicon.py changes the artwork. -->
+  <link rel="icon" href="favicon.png?v=3" type="image/png" sizes="96x96">
+  <link rel="icon" href="favicon.ico?v=3" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&amp;family=Source+Sans+3:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="css/bulma.min.css">
+  <link rel="stylesheet" href="css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="css/academicons.min.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+  <nav class="site-nav">
+    <ul>
+      <li><a class="nav-link active" href="index.html">Home</a></li>
+      <li><a class="nav-link" href="#news">News</a></li>
+      <li><a class="nav-link" href="#publications">Publications</a></li>
+      <li><a class="nav-link" href="#projects">Project</a></li>
+      <li><a class="nav-link" href="#awards">Honors &amp; Awards</a></li>
+    </ul>
+  </nav>
+
+  <section class="section">
+    <div class="container is-max-desktop">
+
+      <!-- ── Hero ─────────────────────────────────── -->
+      <div class="columns is-vcentered">
+        <div class="column is-one-quarter">
+          <figure class="portrait">
+            <img src="images/profile.jpg" alt="Portrait of Seungyoon Lee">
+          </figure>
+        </div>
+        <div class="column">
+          <h1 class="title is-3">Seungyoon Lee</h1>
+          <div class="content">
+            <p>
+              I am Ph.D. student at the
+              <a href="https://nlp.korea.ac.kr" target="_blank" rel="noopener">NLP &amp; AI Lab</a>,
+              Korea University, advised by Prof.
+              <a href="https://scholar.google.com/citations?user=HMTkz7oAAAAJ" target="_blank" rel="noopener">Heuiseok Lim</a>.
+              My research centers on large language models &mdash; Cross-lingual Transfer, Policy
+              Optimization, Information Retrieval, and Retrieval-Augmented Generation. My primary
+              focus lies in scalable representation learning and developing new training paradigms for language models.
+            </p>
+          </div>
+          <div class="buttons hero-links">
+            <a class="button is-small is-rounded" href="CV.pdf" download>
+              <span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>CV</span>
+            </a>
+            <a class="button is-small is-rounded" href="https://scholar.google.com/citations?user=WhlpvbkAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+              <span class="icon is-small"><i class="ai ai-google-scholar"></i></span><span>Scholar</span>
+            </a>
+            <a class="button is-small is-rounded" href="https://github.com/dltmddbs100" target="_blank" rel="noopener">
+              <span class="icon is-small"><i class="fab fa-github"></i></span><span>Github</span>
+            </a>
+            <a class="button is-small is-rounded" href="https://www.linkedin.com/in/seungyoon-lee-a220a419b/" target="_blank" rel="noopener">
+              <span class="icon is-small"><i class="fab fa-linkedin"></i></span><span>LinkedIn</span>
+            </a>
+            <a class="button is-small is-rounded" href="mailto:dltmddbs100@korea.ac.kr">
+              <span class="icon is-small"><i class="fas fa-envelope"></i></span><span>Email</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── News ─────────────────────────────────── -->
+      <h2 class="title is-4 mt-6" id="news">News</h2>
+      <ul id="news-list">
+<!-- BEGIN:news -->
+<li class="news-item"><b>Aug 2026</b>: Two papers, <a href="#language-chain"><b>CRPO</b></a> and <a href="#cultureconverse"><b>CultureConverse</b></a>, have been accepted @ <a href="https://2026.emnlp.org/">EMNLP 2026</a>! 🎉 🇭🇺</li>
+<li class="news-item"><b>May 2026</b>: Our work, <a href="#clear"><b>CLEAR</b></a>, has been accepted to the main conference @ <a href="https://2026.aclweb.org/">ACL 2026</a>! 🎉 🇺🇸</li>
+<li class="news-item"><b>May 2026</b>: Two papers have been accepted @ <a href="https://www.mellm.org/">ACL 2026 MeLLM Workshop</a>, on cross-lingual information retrieval. 🇺🇸</li>
+<li class="news-item"><b>Feb 2026</b>: <a href="https://huggingface.co/NC-AI-consortium-VAETKI/VAETKI"><b>VAETKI</b></a>, Korea's sovereign AI foundation model, has been released. I served as the post-training team leader for the Korea University team. 🇰🇷</li>
+<li class="news-item"><b>Oct 2025</b>: 🏆 Our work, <a href="https://koreascience.kr/article/CFKO202533050427020.pub?&amp;lang=en"><b>KULLM-RAG</b></a>, received the <b>Best Paper Award</b> @ HCLT 2025. 🇰🇷</li>
+<li class="news-item"><b>Aug 2025</b>: Our work, <a href="#torso"><b>TORSO</b></a>, has been accepted @ <a href="https://2025.emnlp.org/">EMNLP 2025</a> as an <b>Oral</b> presentation! 🇨🇳</li>
+<li class="news-item"><b>May 2025</b>: Our work, <a href="#salt"><b>SALT</b></a>, has been accepted @ <a href="https://2025.aclweb.org/">ACL 2025 Findings</a>! 🇦🇹</li>
+<li class="news-item"><b>Jan 2025</b>: Two papers, <a href="#find-intention"><b>FindIntInst</b></a> and <a href="#flex"><b>FLEX</b></a>, have been accepted @ <a href="https://2025.naacl.org/">NAACL 2025 Findings</a>! 🇺🇸</li>
+<li class="news-item is-hidden-news"><b>Dec 2024</b>: Our work, <a href="#migrate"><b>MIGRATE</b></a>, has been accepted @ <a href="https://coling2025.org/">COLING 2025</a>. 🇦🇪</li>
+<li class="news-item is-hidden-news"><b>Sep 2024</b>: Our work, <a href="#multifaceted-mt"><b>Translation of Multifaceted Data</b></a>, has been accepted @ <a href="https://2024.emnlp.org/">EMNLP 2024 Findings</a>. 🇺🇸</li>
+<li class="news-item is-hidden-news"><b>May 2024</b>: Our work, <a href="#length-bpe"><b>LeVoC</b></a>, has been accepted @ <a href="https://2024.aclweb.org/">ACL 2024 Findings</a>. 🇹🇭</li>
+<li class="news-item is-hidden-news"><b>Mar 2024</b>: Our work, <a href="#korean-bias"><b>Exploring Inherent Biases in LLMs within Korean Social Context</b></a>, has been accepted @ <a href="https://naacl2024-srw.github.io/accepted">NAACL 2024 SRW</a>. 🇲🇽</li>
+<li class="news-item is-hidden-news"><b>Feb 2024</b>: Our work, <a href="#khscp"><b>KHSCP</b></a>, has been accepted @ <a href="https://lrec-coling-2024.org/">LREC-COLING 2024</a> as an <b>Oral</b> presentation. 🇮🇹</li>
+<li class="news-item is-hidden-news"><b>Oct 2023</b>: 🏆 Received two <b>Best Paper Awards</b> @ HCLT 2023, for <a href="https://koreascience.kr/article/CFKO202306643317050.pub?&amp;lang=en">KoCheckGPT</a> and <a href="https://koreascience.kr/article/CFKO202306643317435.page?&amp;lang=en">Analysis of Toxicity and Bias of ChatGPT</a>. 🇰🇷</li>
+<!-- END:news -->
+      </ul>
+      <button id="toggle-news-btn" type="button" aria-expanded="false" aria-controls="news-list">
+        <span class="icon"><i class="fas fa-chevron-down"></i></span>
+        <span class="toggle-label">Show All News</span>
+      </button>
+
+      <!-- ── Publications ─────────────────────────── -->
+      <h2 class="title is-4 mt-6" id="publications">Publications</h2>
+<!-- BEGIN:publications -->
+<h3 class="title is-5 year-header">2026</h3>
+<div class="columns is-vcentered publication-block" id="language-chain">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/language-chain.png">
+      <img src="images/pub/language-chain.png" alt="Language Chain in Alignment: Cross-Lingual Ranking Preference Optimization teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Language Chain in Alignment: Cross-Lingual Ranking Preference Optimization</h3>
+    <p class="publication-authors"><span class="author-me">Seungyoon Lee</span>, Minhyuk Kim, Jungseob Lee, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-emnlp">EMNLP 2026</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://arxiv.org/abs/2608.23149" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="clear">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/clear.png">
+      <img src="images/pub/clear.png" alt="CLEAR: Cross-Lingual Enhancement in Retrieval via Reverse-training teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">CLEAR: Cross-Lingual Enhancement in Retrieval via Reverse-training</h3>
+    <p class="publication-authors"><span class="author-me">Seungyoon Lee</span>, Minhyuk Kim, Seongtae Hong, Youngjoon Jang, Dongsuk Oh, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-acl">ACL 2026</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2026.acl-long.13" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a><a class="button is-small is-rounded" href="https://github.com/dltmddbs100/CLEAR" target="_blank" rel="noopener"><span class="icon is-small"><i class="fab fa-github"></i></span><span>Code</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="cultureconverse">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/cultureconverse.png">
+      <img src="images/pub/cultureconverse.png" alt="CultureConverse: A Multilingual Multi-turn Simulation Harness for Culturally Grounded Assistance in East and Southeast Asia teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">CultureConverse: A Multilingual Multi-turn Simulation Harness for Culturally Grounded Assistance in East and Southeast Asia</h3>
+    <p class="publication-authors">Bryan Chen Zhengyu Tan, Weihua Zheng, Thong T. Doan, Bich Ngoc Doan, Jia Wang Peh, Xiaoyuan Yi, Jing Yao, Xing Xie, Nancy F. Chen, Zhengyuan Liu, JinYeong Bak, Wafi Shamdi, Soo Kai Chie, Liew Yu Siong, Aina Azyyati Binti Mohamad Rezal, Lew Yan Yan Vanessa, Huadan Wu, Dylan Raharja, Nadya Yuki Wangsajaya, Akane Fukushige, Kazushi Kato, Koji Inoue, Tatsuya Kawahara, Jaehyung Seo, Dongjun Kim, <span class="author-me">Seungyoon Lee</span>, Zi Haur Pang, Rui Yang Tan, Charibeth Ko Cheng, Maria Regina Justina Estuar, Jann Railey Montalan, Pham Minh Duc, Roy Ka-Wei Lee</p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-emnlp">EMNLP 2026</span>
+    </p>
+    
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="query-synergy">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/query-synergy.png">
+      <img src="images/pub/query-synergy.png" alt="Query-Synergy: Leveraging High-Resource Languages for Improving Retrieval Performance Across Multiple Languages teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Query-Synergy: Leveraging High-Resource Languages for Improving Retrieval Performance Across Multiple Languages</h3>
+    <p class="publication-authors">Seongtae Hong<sup>*</sup>, Jungseob Lee<sup>*</sup>, Hyeonseok Moon, <span class="author-me">Seungyoon Lee</span>, Youngjoon Jang, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-acl">ACL 2026 MeLLM Workshop</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2026.mellm-1.4" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="ko-en-retrieval">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/ko-en-retrieval.png">
+      <img src="images/pub/ko-en-retrieval.png" alt="Improving Korean-English Cross-Lingual Retrieval: A Data-Centric Study of Language Composition and Model Merging teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Improving Korean-English Cross-Lingual Retrieval: A Data-Centric Study of Language Composition and Model Merging</h3>
+    <p class="publication-authors">Youngjoon Jang, Junyoung Son, Taemin Lee, Seongtae Hong, Hyeonseok Moon, <span class="author-me">Seungyoon Lee</span>, Andrew Matteson, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-acl">ACL 2026 MeLLM Workshop</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2026.mellm-1.3" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="lamar">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/lamar.png">
+      <img src="images/pub/lamar.png" alt="LAMAR: An Open Language-Aware Multilingual Alignment Reranker teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">LAMAR: An Open Language-Aware Multilingual Alignment Reranker</h3>
+    <p class="publication-authors">Seongtae Hong, Youngjoon Jang, Jungseob Lee, <span class="author-me">Seungyoon Lee</span>, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-arxiv">arXiv 2026</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://arxiv.org/abs/2607.22042" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a><a class="button is-small is-rounded" href="https://huggingface.co/nlpai-lab/LAMAR-600m" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-robot"></i></span><span>Model</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="answer-cot">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/answer-cot.png">
+      <img src="images/pub/answer-cot.png" alt="Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models</h3>
+    <p class="publication-authors">Jungseob Lee, <span class="author-me">Seungyoon Lee</span>, Suhyune Son, Dongyub Jude Lee, Sungbin Han, Sugyeong Eo, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-arxiv">arXiv 2026</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://arxiv.org/abs/2607.14552" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="beyond-penalizing">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/beyond-penalizing.png">
+      <img src="images/pub/beyond-penalizing.png" alt="Beyond Penalizing Mistakes: Stabilizing Efficiency Training in Large Reasoning Models via Adaptive Correct-Only Rewards teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Beyond Penalizing Mistakes: Stabilizing Efficiency Training in Large Reasoning Models via Adaptive Correct-Only Rewards</h3>
+    <p class="publication-authors">Jungseob Lee<sup>*</sup>, <span class="author-me">Seungyoon Lee</span><sup>*</sup>, Seongtae Hong, Minhyuk Kim, Chanjun Park, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-arxiv">arXiv 2026</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://arxiv.org/abs/2606.22716" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="prism">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/prism.png">
+      <img src="images/pub/prism.png" alt="PRISM: Pruning via Interference-Signal Maximization for LLM Merging teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">PRISM: Pruning via Interference-Signal Maximization for LLM Merging</h3>
+    <p class="publication-authors">Jungseob Lee, <span class="author-me">Seungyoon Lee</span>, Sugyeong Eo, Hyeonseok Moon, Jaehyung Seo, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-preprint">Preprint</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://openreview.net/pdf?id=ph9XwC5y0q" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="skin-deep">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/skin-deep.png">
+      <img src="images/pub/skin-deep.png" alt="Skin-Deep: A Geometric Diagnostic for Alignment Fragility in Large Language Model Representations teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Skin-Deep: A Geometric Diagnostic for Alignment Fragility in Large Language Model Representations</h3>
+    <p class="publication-authors">Dongyub Jude Lee, Jungseob Lee, <span class="author-me">Seungyoon Lee</span>, Seongtae Hong, Suhyune Son, Sugyeong Eo, Jaehyung Seo, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-arxiv">arXiv 2026</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://arxiv.org/abs/2606.22676" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a><a class="button is-small is-rounded" href="https://github.com/js-lee-AI/skin-deep" target="_blank" rel="noopener"><span class="icon is-small"><i class="fab fa-github"></i></span><span>Code</span></a></div>
+  </div>
+</div>
+<h3 class="title is-5 year-header">2025</h3>
+<div class="columns is-vcentered publication-block" id="salt">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/salt.png">
+      <img src="images/pub/salt.png" alt="Semantic Aware Linear Transfer by Recycling Pre-trained Language Models for Cross-lingual Transfer teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Semantic Aware Linear Transfer by Recycling Pre-trained Language Models for Cross-lingual Transfer</h3>
+    <p class="publication-authors"><span class="author-me">Seungyoon Lee</span>, Seongtae Hong, Hyeonseok Moon, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-acl">ACL 2025 Findings</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2025.findings-acl.832" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="torso">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/torso.png">
+      <img src="images/pub/torso.png" alt="TORSO: Template-Oriented Reasoning Towards General Tasks teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">TORSO: Template-Oriented Reasoning Towards General Tasks</h3>
+    <p class="publication-authors">Minhyuk Kim, <span class="author-me">Seungyoon Lee</span>, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-emnlp">EMNLP 2025</span><span class="award-badge">Oral</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2025.emnlp-main.851" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="find-intention">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/find-intention.png">
+      <img src="images/pub/find-intention.png" alt="Find the Intention of Instruction: Comprehensive Evaluation of Instruction Understanding for Large Language Models teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Find the Intention of Instruction: Comprehensive Evaluation of Instruction Understanding for Large Language Models</h3>
+    <p class="publication-authors">Hyeonseok Moon, Jaehyung Seo, <span class="author-me">Seungyoon Lee</span>, Chanjun Park<sup>&dagger;</sup>, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-naacl">NAACL 2025 Findings</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2025.findings-naacl.330" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="flex">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/flex.png">
+      <img src="images/pub/flex.png" alt="FLEX: A Benchmark for Evaluating Robustness of Fairness in Large Language Models teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">FLEX: A Benchmark for Evaluating Robustness of Fairness in Large Language Models</h3>
+    <p class="publication-authors">Dahyun Jung<sup>*</sup>, <span class="author-me">Seungyoon Lee</span><sup>*</sup>, Hyeonseok Moon, Chanjun Park<sup>&dagger;</sup>, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-naacl">NAACL 2025 Findings</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2025.findings-naacl.199" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="migrate">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/migrate.png">
+      <img src="images/pub/migrate.png" alt="MIGRATE: Cross-Lingual Adaptation of Domain-Specific LLMs through Code-Switching and Embedding Transfer teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">MIGRATE: Cross-Lingual Adaptation of Domain-Specific LLMs through Code-Switching and Embedding Transfer</h3>
+    <p class="publication-authors">Seongtae Hong, <span class="author-me">Seungyoon Lee</span>, Hyeonseok Moon, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-coling">COLING 2025</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2025.coling-main.617" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<h3 class="title is-5 year-header">2024</h3>
+<div class="columns is-vcentered publication-block" id="multifaceted-mt">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/multifaceted-mt.png">
+      <img src="images/pub/multifaceted-mt.png" alt="Translation of Multifaceted Data without Re-Training of Machine Translation Systems teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Translation of Multifaceted Data without Re-Training of Machine Translation Systems</h3>
+    <p class="publication-authors">Hyeonseok Moon, <span class="author-me">Seungyoon Lee</span>, Seongtae Hong, Seungjun Lee, Chanjun Park, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-emnlp">EMNLP 2024 Findings</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2024.findings-emnlp.114" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="length-bpe">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/length-bpe.png">
+      <img src="images/pub/length-bpe.png" alt="Length-aware Byte Pair Encoding for Mitigating Over-segmentation in Korean Machine Translation teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Length-aware Byte Pair Encoding for Mitigating Over-segmentation in Korean Machine Translation</h3>
+    <p class="publication-authors">Jungseob Lee<sup>*</sup>, Hyeonseok Moon<sup>*</sup>, Seungjun Lee, Chanjun Park, Sugyeong Eo, Hyunwoong Ko, Jaehyung Seo, <span class="author-me">Seungyoon Lee</span>, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-acl">ACL 2024 Findings</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2024.findings-acl.135" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="korean-bias">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/korean-bias.png">
+      <img src="images/pub/korean-bias.png" alt="Exploring Inherent Biases in LLMs within Korean Social Context: A Comparative Analysis of ChatGPT and GPT-4 teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Exploring Inherent Biases in LLMs within Korean Social Context: A Comparative Analysis of ChatGPT and GPT-4</h3>
+    <p class="publication-authors"><span class="author-me">Seungyoon Lee</span>, Dongjun Kim, Dahyun Jung, Chanjun Park<sup>&dagger;</sup>, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-naacl">NAACL 2024 SRW</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2024.naacl-srw.11" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="khscp">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/khscp.png">
+      <img src="images/pub/khscp.png" alt="Leveraging Pre-existing Resources for Data-Efficient Counter-Narrative Generation in Korean teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Leveraging Pre-existing Resources for Data-Efficient Counter-Narrative Generation in Korean</h3>
+    <p class="publication-authors"><span class="author-me">Seungyoon Lee</span>, Chanjun Park, Dahyun Jung, Hyeonseok Moon, Jaehyung Seo, Sugyeong Eo, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-lreccoling">LREC-COLING 2024</span><span class="award-badge">Oral</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2024.lrec-main.907" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a><a class="button is-small is-rounded" href="https://github.com/dltmddbs100/KHSCP" target="_blank" rel="noopener"><span class="icon is-small"><i class="fab fa-github"></i></span><span>Code</span></a></div>
+  </div>
+</div>
+<h3 class="title is-5 year-header">~2023</h3>
+<div class="columns is-vcentered publication-block" id="alternative-speech">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/alternative-speech.png">
+      <img src="images/pub/alternative-speech.png" alt="Alternative Speech: Complementary Method to Counter-Narrative for Better Discourse teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Alternative Speech: Complementary Method to Counter-Narrative for Better Discourse</h3>
+    <p class="publication-authors"><span class="author-me">Seungyoon Lee</span><sup>*</sup>, Dahyun Jung<sup>*</sup>, Chanjun Park<sup>*</sup>, Seolhwa Lee, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-icdm">ICDM 2023 DCAI Workshop</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://arxiv.org/abs/2401.14616" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<div class="columns is-vcentered publication-block" id="focus-on-focus">
+  <div class="column is-4">
+    <div class="publication-image" data-teaser="images/pub/focus-on-focus.png">
+      <img src="images/pub/focus-on-focus.png" alt="Focus on FoCus: Is FoCus focused on Context, Knowledge and Persona? teaser" loading="lazy">
+      <span class="teaser-zoom-hint"><i class="fas fa-expand"></i></span>
+    </div>
+  </div>
+  <div class="column">
+    <h3 class="publication-title">Focus on FoCus: Is FoCus focused on Context, Knowledge and Persona?</h3>
+    <p class="publication-authors"><span class="author-me">Seungyoon Lee</span><sup>*</sup>, Jungseob Lee<sup>*</sup>, Chanjun Park, Sugyeong Eo, Hyeonseok Moon, Jaehyung Seo, Jeongbae Park, Heuiseok Lim<sup>&dagger;</sup></p>
+    <p class="publication-venue">
+      <span class="venue-badge venue-coling">COLING 2022 CCGPK Workshop</span>
+    </p>
+    <div class="buttons publication-links"><a class="button is-small is-rounded" href="https://aclanthology.org/2022.ccgpk-1.1" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>PDF</span></a></div>
+  </div>
+</div>
+<!-- END:publications -->
+
+      <!-- ── Project ────────────────────────── -->
+      <h2 class="title is-4 mt-6" id="projects">Project</h2>
+      <div class="experience-list project-list">
+<!-- BEGIN:projects -->
+<div class="experience-entry project-card" id="vaetki">
+  <div class="experience-date">Jun 2025 &ndash; Jan 2026</div>
+  <div class="experience-main">
+    <div class="experience-title">
+      <span class="project-mark">VAETKI</span>
+      <span class="project-tagline">&mdash; Korean Sovereign AI Foundation Model</span>
+    </div>
+    <div class="experience-desc"><span class="role-pill">Post-training Team Leader</span>NC AI (NCSOFT)-led consortium</div>
+    <ul class="experience-desc project-points"><li>Led the full post-training pipeline &mdash; Supervised Fine-Tuning, Preference Optimization, and Multi-Node Distributed Training.</li><li>Biggest National sovereign AI foundation model project organized by the Ministry of Science and ICT.</li><li>VAETKI is a 100B+ parameter Mixture-of-Experts model (11B active at inference) with custom Multi-head Latent Attention.</li></ul>
+    <div class="buttons project-links"><a class="button is-small is-rounded" href="https://huggingface.co/NC-AI-consortium-VAETKI/VAETKI" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-robot"></i></span><span>Model</span></a><a class="button is-small is-rounded" href="https://github.com/wbl-ncai/VAETKI/blob/releases/v1.0.0/VAETKI_Technical_Report.pdf" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-file-pdf"></i></span><span>Technical Report</span></a><a class="button is-small is-rounded" href="https://www.korea.ac.kr/bbs/ko/42/120917/artclView.do" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-newspaper"></i></span><span>Korea University</span></a><a class="button is-small is-rounded" href="https://www.aitimes.kr/news/articleView.html?idxno=37944" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-newspaper"></i></span><span>AI Times</span></a><a class="button is-small is-rounded" href="https://www.newstomato.com/ReadNews.aspx?no=1270232" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-newspaper"></i></span><span>Newstomato</span></a></div>
+  </div>
+</div>
+<div class="experience-entry project-card" id="kullm-r">
+  <div class="experience-date">Feb &ndash; Oct 2025</div>
+  <div class="experience-main">
+    <div class="experience-title">
+      <span class="project-mark">KULLM-R</span>
+      <span class="project-tagline">&mdash; Efficient Korean Reasoning Model</span>
+    </div>
+    <div class="experience-desc"><span class="role-pill">Project Manager</span>NLP &amp; AI Lab, Korea University</div>
+    <ul class="experience-desc project-points"><li>Build an efficient Korean reasoning model based on Qwen3 via reinforcement learning.</li><li>Superior reasoning efficiency and mitigation of the language confusion phenomenon in Korean.</li></ul>
+    <div class="buttons project-links"><a class="button is-small is-rounded" href="https://huggingface.co/nobrand/KULLM-R" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-robot"></i></span><span>Model</span></a></div>
+  </div>
+</div>
+<div class="experience-entry project-card" id="kullm3">
+  <div class="experience-date">Jan &ndash; Jul 2024</div>
+  <div class="experience-main">
+    <div class="experience-title">
+      <span class="project-mark">KULLM3</span>
+      <span class="project-tagline">&mdash; Language Transfer in Large Language Model</span>
+    </div>
+    <div class="experience-desc"><span class="role-pill">Lead Researcher</span>NLP &amp; AI Lab, Korea University</div>
+    <ul class="experience-desc project-points"><li>Developed a new embedding transfer method for smooth language adaptation.</li><li>An advanced instruction-following and fluent chat model specialized in Korean, closely following gpt-3.5-turbo.</li></ul>
+    <div class="buttons project-links"><a class="button is-small is-rounded" href="https://huggingface.co/nlpai-lab/KULLM3" target="_blank" rel="noopener"><span class="icon is-small"><i class="fas fa-robot"></i></span><span>Model</span></a><a class="button is-small is-rounded" href="https://github.com/nlpai-lab/KULLM" target="_blank" rel="noopener"><span class="icon is-small"><i class="fab fa-github"></i></span><span>Github</span></a></div>
+  </div>
+</div>
+<!-- END:projects -->
+      </div>
+
+      <!-- ── Honors and Awards ────────────────────── -->
+      <h2 class="title is-4 mt-6" id="awards">Honors &amp; Awards</h2>
+      <div class="experience-list">
+<!-- BEGIN:awards -->
+<div class="experience-entry">
+  <div class="experience-main">
+    <div class="experience-title">Best Paper Award</div>
+    <div class="experience-desc">Annual Conference on Human and Cognitive Language Technology (HCLT 2025)</div>
+    <div class="experience-desc"><a href="https://koreascience.kr/article/CFKO202533050427020.pub?&amp;lang=en" target="_blank" rel="noopener">KULLM-RAG: A RAG-Specialized Large Language Model with Intelligent Self-Verification</a></div>
+  </div>
+  <div class="experience-date">Oct 2025</div>
+</div>
+<div class="experience-entry">
+  <div class="experience-main">
+    <div class="experience-title">Best Paper Award</div>
+    <div class="experience-desc">Annual Conference on Human and Cognitive Language Technology (HCLT 2023)</div>
+    <div class="experience-desc"><a href="https://koreascience.kr/article/CFKO202306643317050.pub?&amp;lang=en" target="_blank" rel="noopener">KoCheckGPT: Korean LLM written document detector</a></div>
+  </div>
+  <div class="experience-date">Oct 2023</div>
+</div>
+<div class="experience-entry">
+  <div class="experience-main">
+    <div class="experience-title">Best Paper Award</div>
+    <div class="experience-desc">Annual Conference on Human and Cognitive Language Technology (HCLT 2023)</div>
+    <div class="experience-desc"><a href="https://koreascience.kr/article/CFKO202306643317435.page?&amp;lang=en" target="_blank" rel="noopener">Analysis of Toxicity and Bias of ChatGPT within Korean Social Context</a></div>
+  </div>
+  <div class="experience-date">Oct 2023</div>
+</div>
+<div class="experience-entry">
+  <div class="experience-main">
+    <div class="experience-title">Ministry of Science and ICT Award</div>
+    <div class="experience-desc">ICT Challenge</div>
+    <div class="experience-desc"><a href="https://hiai.korea.ac.kr/award/?mod=document&amp;uid=160" target="_blank" rel="noopener">2nd place</a></div>
+  </div>
+  <div class="experience-date">2022</div>
+</div>
+<div class="experience-entry">
+  <div class="experience-main">
+    <div class="experience-title">Statistics Korea Award</div>
+    <div class="experience-desc">Artificial Intelligence Competition</div>
+    <div class="experience-desc"><a href="https://github.com/dltmddbs100/KSIC_Automation" target="_blank" rel="noopener">1st place &mdash; HiBERT, an architecture capturing hierarchical information of the Korea Standard Industry Code</a></div>
+  </div>
+  <div class="experience-date">2022</div>
+</div>
+<!-- END:awards -->
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="content has-text-centered">
+      <p class="footer-links">
+        <a href="https://github.com/dltmddbs100" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        &nbsp;
+        <a href="https://scholar.google.com/citations?user=WhlpvbkAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+        &nbsp;
+        <a href="https://www.linkedin.com/in/seungyoon-lee-a220a419b/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        &nbsp;
+        <a href="mailto:dltmddbs100@korea.ac.kr" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </p>
+      <p class="is-size-7 has-text-grey">
+        &copy; Seungyoon Lee. Built with Bulma and hosted on GitHub Pages.
+      </p>
+    </div>
+  </footer>
+
+  <div class="teaser-modal" role="dialog" aria-modal="true" aria-label="Enlarged teaser image">
+    <div class="teaser-modal-bg"></div>
+    <button class="teaser-modal-close" type="button" aria-label="Close">&times;</button>
+    <div class="teaser-modal-content"><img alt=""></div>
+  </div>
+
+  <script src="js/site.js"></script>
+</body>
+
+</html>
