@@ -7,7 +7,7 @@
     "venue": "EMNLP 2026",
     "group": "2026",
     "badges": [],
-    "links": [{"label": "PDF", "url": "https://arxiv.org/abs/2608.23149", "icon": "fas fa-file-pdf"}],
+    "links": [{"label": "PDF", "url": "https://arxiv.org/abs/2608.23149", "icon": "fas fa-file-pdf"}, {"label": "Code", "url": "https://github.com/dltmddbs100/CRPO", "icon": "fab fa-github"}],
     "pdf_url": "https://arxiv.org/pdf/2608.23149"
   },
   {
