@@ -32,8 +32,8 @@
     "venue": "EMNLP 2026",
     "group": "2026",
     "badges": [],
-    "links": [],
-    "pdf_url": null
+    "links": [{"label": "PDF", "url": "https://arxiv.org/abs/2608.28405", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://arxiv.org/pdf/2608.28405"
   },
   {
     "key": "query-synergy",
