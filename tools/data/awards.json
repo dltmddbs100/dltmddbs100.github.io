@@ -1,6 +1,13 @@
 [
   {
     "name": "Best Paper Award",
+    "venue": "Annual Conference on Human and Cognitive Language Technology (HCLT 2026)",
+    "detail": "Length Bias Calibration in Reward Models for Direct Preference Optimization",
+    "detail_url": null,
+    "date": "Oct 2026"
+  },
+  {
+    "name": "Best Paper Award",
     "venue": "Annual Conference on Human and Cognitive Language Technology (HCLT 2025)",
     "detail": "KULLM-RAG: A RAG-Specialized Large Language Model with Intelligent Self-Verification",
     "detail_url": "https://koreascience.kr/article/CFKO202533050427020.pub?&lang=en",
