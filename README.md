@@ -6,7 +6,7 @@ NLP Researcher & Integrated M.S./Ph.D. Student at Korea University (NLP & AI Lab
 
 ## About
 
-Personal academic website featuring publications, research projects, news, and a downloadable CV.
+Personal academic website featuring publications, research projects, news, and a CV (PDF).
 Research interests: large language models — cross-lingual transfer, policy optimization,
 information retrieval, and retrieval-augmented generation.
 
