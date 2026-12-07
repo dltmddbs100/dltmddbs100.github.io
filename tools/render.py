@@ -8,8 +8,9 @@ from __future__ import annotations
 
 from html import escape
 
-GROUP_ORDER = ["2026", "2025", "2024", "~2023", "preprint"]
+GROUP_ORDER = ["2027", "2026", "2025", "2024", "~2023", "preprint"]
 GROUP_LABELS = {
+    "2027": "2027",
     "2026": "2026",
     "2025": "2025",
     "2024": "2024",

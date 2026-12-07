@@ -1,5 +1,31 @@
 [
   {
+    "key": "lean",
+    "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+    "authors": ["Seungyoon Lee", "Seongtae Hong", "Sungbin Han", "Jungseob Lee", "Chanjun Park", "Heuiseok Lim"],
+    "marks": {"Chanjun Park": "†", "Heuiseok Lim": "†"},
+    "venue": "AAAI 2027",
+    "group": "2027",
+    "badges": [],
+    "links": [
+      {"label": "PDF", "url": "https://arxiv.org/abs/2612.03679", "icon": "fas fa-file-pdf"},
+      {"label": "Code", "url": "https://github.com/dltmddbs100/LEAN", "icon": "fab fa-github"},
+      {"label": "Model", "url": "https://huggingface.co/nlpai-lab/LEAN-base", "icon": "fas fa-robot"}
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.03679"
+  },
+  {
+    "key": "answer-cot",
+    "title": "Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models",
+    "authors": ["Jungseob Lee", "Seungyoon Lee", "Suhyune Son", "Dongyub Jude Lee", "Sungbin Han", "Sugyeong Eo", "Heuiseok Lim"],
+    "marks": {"Sugyeong Eo": "†", "Heuiseok Lim": "†"},
+    "venue": "AAAI 2027",
+    "group": "2027",
+    "badges": [],
+    "links": [{"label": "PDF", "url": "https://arxiv.org/abs/2607.14552", "icon": "fas fa-file-pdf"}],
+    "pdf_url": "https://arxiv.org/pdf/2607.14552"
+  },
+  {
     "key": "language-chain",
     "title": "Language Chain in Alignment: Cross-Lingual Ranking Preference Optimization",
     "authors": ["Seungyoon Lee", "Minhyuk Kim", "Jungseob Lee", "Heuiseok Lim"],
@@ -194,17 +220,6 @@
       {"label": "Model", "url": "https://huggingface.co/nlpai-lab/LAMAR-600m", "icon": "fas fa-robot"}
     ],
     "pdf_url": "https://arxiv.org/pdf/2607.22042"
-  },
-  {
-    "key": "answer-cot",
-    "title": "Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models",
-    "authors": ["Jungseob Lee", "Seungyoon Lee", "Suhyune Son", "Dongyub Jude Lee", "Sungbin Han", "Sugyeong Eo", "Heuiseok Lim"],
-    "marks": {"Heuiseok Lim": "†"},
-    "venue": "arXiv 2026",
-    "group": "preprint",
-    "badges": [],
-    "links": [{"label": "PDF", "url": "https://arxiv.org/abs/2607.14552", "icon": "fas fa-file-pdf"}],
-    "pdf_url": "https://arxiv.org/pdf/2607.14552"
   },
   {
     "key": "beyond-penalizing",
