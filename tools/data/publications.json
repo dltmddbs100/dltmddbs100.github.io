@@ -22,7 +22,7 @@
     "venue": "AAAI 2027",
     "group": "2027",
     "badges": [],
-    "links": [{"label": "PDF", "url": "https://arxiv.org/abs/2607.14552", "icon": "fas fa-file-pdf"}],
+    "links": [{"label": "PDF", "url": "https://arxiv.org/abs/2607.14552", "icon": "fas fa-file-pdf"}, {"label": "Code", "url": "https://github.com/js-lee-AI/answer-leakage", "icon": "fab fa-github"}],
     "pdf_url": "https://arxiv.org/pdf/2607.14552"
   },
   {
